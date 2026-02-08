@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Fix - قطع غيار السيارات</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!--Main  Favicon  -->
+<link rel="shortcut icon" href="./favIcon/favicon.ico" type="image/x-icon">
+
+<!-- Favicon dif sizes -->
+<link rel="icon" href="./favIcon/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="icon" href="./favIcon/favicon-32x32.png" type="image/png" sizes="32x32">
+
+<!-- android & apple-->
+<link rel="apple-touch-icon" sizes="180x180" href="./favIcon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./favIcon/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./favIcon/android-chrome-512x512.png">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1><a href="index.html">Motor Fix</a></h1>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="./html/categories.html">التصنيفات</a></li>
+                    <li><a href="./html/products.html">المنتجات</a></li>
+                    <li><a href="./html/about.html">عن الشركة</a></li>
+                    <li><a href="./html/contact.html">اتصل بنا</a></li>
+                    <li class="./html/cart-icon">
+                        <a href="./html/cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+
+                </ul>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>قطع غيار سيارات أصلية بأسعار تنافسية</h2>
+                <p>نوفر لكم أفضل قطع الغيار للسيارات مع ضمان الجودة والصلاحية</p>
+                <div class="hero-buttons">
+                    <a href="./html/products.html" class="btn btn-primary">تسوق الآن</a>
+                    <a href="./html/categories.html" class="btn btn-secondary">تصفح التصنيفات</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>التصنيفات الرئيسية</h2>
+                <p>اختر من بين مجموعة واسعة من قطع الغيار</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3>زيوت و سوائل</h3>
+                    <p>زيوت المحرك والمحركات والفرامل</p>
+                    <a href="./html/products.html?category=oils" class="category-link">عرض المنتجات</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>قطع المحرك</h3>
+                    <p>أجزاء المحرك الرئيسية والملحقات</p>
+                    <a href="./html/products.html?category=engine" class="category-link">عرض المنتجات</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tire"></i>
+                    </div>
+                    <h3>إطارات وفرامل</h3>
+                    <p>إطارات وفرامل لكافة أنواع السيارات</p>
+                    <a href="./html/products.html?category=tires" class="category-link">عرض المنتجات</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-car-battery"></i>
+                    </div>
+                    <h3>بطاريات وكهرباء</h3>
+                    <p>بطاريات وأنظمة كهربائية للسيارات</p>
+                    <a href="./html/products.html?category=batteries" class="category-link">عرض المنتجات</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>منتجات مميزة</h2>
+                <p>أفضل المنتجات المختارة بعناية</p>
+            </div>
+            
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+            
+            <div class="text-center">
+                <a href="./html/products.html" class="btn btn-primary">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا تختار Motor Fix؟</h2>
+                <p>نحن نقدم الأفضل لعملائنا</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>ضمان الجودة</h3>
+                    <p>جميع منتجاتنا أصلية ومعتمدة من الشركات المصنعة</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>توصيل لكافة أنحاء مصر خلال 24-48 ساعة</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>دعم فني</h3>
+                    <p>فريق دعم فني متخصص لمساعدتك في الاختيار</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>أفضل الأسعار مع عروض وتخفيضات دائمة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Motor Fix</h3>
+                <p>متجرك الموثوق لقطع غيار السيارات الأصلية بأسعار تنافسية وخدمة مميزة في مصر.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="./html/index.html">الرئيسية</a></li>
+                    <li><a href="./html/categories.html">التصنيفات</a></li>
+                    <li><a href="./html/products.html">المنتجات</a></li>
+                    <li><a href="./html/about.html">عن الشركة</a></li>
+                    <li><a href="./html/contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>سياسات</h4>
+                <ul>
+                    <li><a href="./html/contact.html">سياسة الإرجاع</a></li>
+                    <li><a href="./html/contact.html" class="active">الشروط والأحكام</a></li>
+                    <li><a href="./html/contact.html">سياسة الخصوصية</a></li>
+                    <li><a href="./html/contact.html">الدعم الفني</a></li>
+                    <li><a href="./html/contact.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>اتصل بنا</h4>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span> كفرالشيخ - مصر </span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>01013706142</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>abdelkader@gmail.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; <span class="current-year">2026</span> Motor Fix</p>
+            <p class="developer-credit">
+                تطوير 
+                <a href="https://api.whatsapp.com/send?phone=201013706142" target="_blank" class="developer-link">
+                    Abdelkader Mohamed &
+                </a> 
+                <a href="https://api.whatsapp.com/send?phone=201010942959" target="_blank" class="developer-link">
+                    Ahmed Nada
+                </a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
